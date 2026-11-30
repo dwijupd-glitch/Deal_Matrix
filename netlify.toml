@@ -1,0 +1,6 @@
+# DealMatrix is a static HTML/CSS/vanilla-JS site with no dependencies.
+# Its files are committed inside the `DealMatrix_` zip archive, so the build
+# step just unpacks them into `dist`, which Netlify then publishes.
+[build]
+  command = "python3 -m zipfile -e DealMatrix_ dist"
+  publish = "dist"
